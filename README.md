@@ -53,12 +53,6 @@ This project was developed as the **capstone project** for Google’s *5-Day AI 
 3. Launch the main notebook or script  
 4. Walk through dataset loading → feature summarization → model build → evaluation → submission export  
 5. Monitor logs and inspect persisted outputs  
-
----
-
-## ✅ Licence & Contributions  
-Licensed under [Your Licence] – feel free to fork and contribute enhancements, agents or new workflows. Pull requests and issues are welcome.
-
 ---
 
 Thank you for exploring!  
